@@ -1,3 +1,13 @@
+## [2.3.0](https://github.com/mrx7014/MRXHalawa-Patches/compare/v2.2.0...v2.3.0) (2026-12-01)
+
+### ✨ New Features
+
+* **youtube:** Add 'About' string to YouTube strings.xml ([51682d0](https://github.com/mrx7014/MRXHalawa-Patches/commit/51682d093f5baab933fc52dddd7caac43e63bbe5))
+
+### 🐛 Bug Fixes
+
+* remove release backmerge to missing dev branch [skip ci] ([04c1c10](https://github.com/mrx7014/MRXHalawa-Patches/commit/04c1c101837eb769870098e7e7228114c98e106b))
+
 ## [2.2.0](https://github.com/mrx7014/MRXHalawa-Patches/compare/v2.1.0...v2.2.0) (2026-12-01)
 
 ### ✨ New Features
