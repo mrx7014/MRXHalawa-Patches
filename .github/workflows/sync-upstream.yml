@@ -84,7 +84,8 @@ jobs:
 
           category = Path('extensions/reddit/src/main/java/app/morphe/extension/reddit/settings/preference/categories/MiscellaneousPreferenceCategory.java')
           text = category.read_text()
-          text = re.sub(r'\s*if \(RedgifsAudioPatch\.isPatchIncluded\(\)\) \{.*?\n\s*\}\n', '\n', text, flags=re.S)
+          text = text.replace('import app.morphe.extension.reddit.patches.RedgifsAudioPatch;\n', '')
+          text = re.sub(r'\s*if \(RedgifsAudioPatch\.isPatchIncluded\(\) \{.*?\n\s*\}\n', '\n', text, flags=re.S)
           text = text.replace('                RedgifsAudioPatch.isPatchIncluded() ||\n', '')
           category.write_text(text)
 
