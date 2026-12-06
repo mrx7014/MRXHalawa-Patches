@@ -102,6 +102,17 @@ jobs:
                        if 'redgifs' not in line.lower()]
               path.write_text('\n'.join(lines) + '\n')
 
+          # Keep the custom Block Channels settings required by the preserved filter.
+          settings = Path('extensions/youtube/src/main/java/app/morphe/extension/youtube/settings/Settings.java')
+          text = settings.read_text()
+          if 'public static final BooleanSetting BLOCK_CHANNELS =' not in text:
+              marker = '    public static final BooleanSetting HIDE_YOUTUBE_DOODLES = new BooleanSetting("morphe_hide_youtube_doodles", TRUE, true, "morphe_hide_youtube_doodles_user_dialog_message");\n'
+              additions = marker + '    // Block channels\n    public static final BooleanSetting BLOCK_CHANNELS = new BooleanSetting("morphe_block_channels", FALSE);\n    public static final StringSetting BLOCK_CHANNELS_LIST = new StringSetting("morphe_block_channels_list", "", true, parent(BLOCK_CHANNELS));\n'
+              if marker not in text:
+                  raise SystemExit('Block Channels settings insertion marker not found')
+              text = text.replace(marker, additions, 1)
+              settings.write_text(text)
+
           # The YouTube Music-only validation task must not survive removal of that module.
           build = Path('patches/build.gradle.kts')
           text = build.read_text()
