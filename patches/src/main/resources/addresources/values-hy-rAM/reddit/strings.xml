@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">Լռելյայն</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Անանուն շրջանառություն</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Ինկոգնիտո</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Կողմային մենյու</string>
   <string name="morphe_screen_filters_title">Զտիչներ</string>

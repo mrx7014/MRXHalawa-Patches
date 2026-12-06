@@ -566,7 +566,6 @@ Isso não pode ser desativado no aplicativo. Somente a limpeza dos dados do apli
   <string name="morphe_private_browsing_mode_entry_default">Padrão</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Navegação Anônima</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incógnito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Barra lateral</string>
   <string name="morphe_screen_filters_title">Filtros</string>

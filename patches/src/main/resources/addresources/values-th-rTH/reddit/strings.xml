@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">ค่าเริ่มต้น</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">การท่องเว็บแบบไม่ระบุตัวตน</string>
   <string name="morphe_private_browsing_mode_entry_incognito">โหมดไม่ระบุตัวตน</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">แถบด้านข้าง</string>
   <string name="morphe_screen_filters_title">ตัวกรอง</string>

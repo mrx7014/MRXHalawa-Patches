@@ -566,7 +566,6 @@ V aplikaci již nebude možné tuto funkci vypnout. Změna je možná pouze vyma
   <string name="morphe_private_browsing_mode_entry_default">Výchozí</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonymní procházení</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Boční panel</string>
   <string name="morphe_screen_filters_title">Filtry</string>

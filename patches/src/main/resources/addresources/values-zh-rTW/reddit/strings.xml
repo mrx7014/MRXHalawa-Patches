@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">預設</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">匿名瀏覽</string>
   <string name="morphe_private_browsing_mode_entry_incognito">無痕模式</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">側邊欄</string>
   <string name="morphe_screen_filters_title">篩選</string>

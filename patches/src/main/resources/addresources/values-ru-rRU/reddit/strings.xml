@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">По умолчанию</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Анонимный просмотр</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Инкогнито</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Боковая панель</string>
   <string name="morphe_screen_filters_title">Фильтры</string>

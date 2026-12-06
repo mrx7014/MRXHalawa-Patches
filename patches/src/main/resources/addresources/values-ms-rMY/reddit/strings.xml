@@ -566,7 +566,6 @@ Ini tidak boleh dimatikan dalam apl. Hanya pembersihan data apl yang boleh memba
   <string name="morphe_private_browsing_mode_entry_default">Lalai</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Pelayaran Tanpa Nama</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Inkognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Bar sisi</string>
   <string name="morphe_screen_filters_title">Penapis</string>

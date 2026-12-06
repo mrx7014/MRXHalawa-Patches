@@ -20,7 +20,6 @@ import app.morphe.extension.reddit.patches.HideMediaViewerComponentsPatch;
 import app.morphe.extension.reddit.patches.KeepMediaViewerInSubredditPatch;
 import app.morphe.extension.reddit.patches.MediaViewerBlackBackgroundPatch;
 import app.morphe.extension.reddit.patches.MediaViewerFadePatch;
-import app.morphe.extension.reddit.patches.RedgifsAudioPatch;
 import app.morphe.extension.reddit.patches.VideoPipPatch;
 import app.morphe.extension.reddit.patches.VideoPlaybackSpeedPatch;
 import app.morphe.extension.reddit.settings.Settings;
@@ -46,7 +45,6 @@ public class MediaPreferenceCategory extends ConditionalPreferenceCategory {
                 KeepMediaViewerInSubredditPatch.isPatchIncluded() ||
                 VideoPlaybackSpeedPatch.isPatchIncluded() ||
                 DefaultVideoQualityPatch.isPatchIncluded() ||
-                RedgifsAudioPatch.isPatchIncluded() ||
                 VideoPipPatch.isPatchIncluded() ||
                 DownloadAllFromGalleryPatch.isPatchIncluded() ||
                 DownloadLocationPatch.isPatchIncluded();
@@ -122,17 +120,6 @@ public class MediaPreferenceCategory extends ConditionalPreferenceCategory {
             group.addPreference(createVideoQualityPreference(
                     context,
                     Settings.VIDEO_QUALITY_DEFAULT_MOBILE
-            ));
-        }
-
-        if (RedgifsAudioPatch.isPatchIncluded()) {
-            group.addPreference(new BooleanSettingPreference(
-                    context,
-                    Settings.REDGIFS_AUDIO
-            ));
-            group.addPreference(new BooleanSettingPreference(
-                    context,
-                    Settings.REDGIFS_HD
             ));
         }
 

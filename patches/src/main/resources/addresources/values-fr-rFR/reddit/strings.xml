@@ -566,7 +566,6 @@ Ceci ne peut pas être désactivé dans l'application. Seul l'effacement des don
   <string name="morphe_private_browsing_mode_entry_default">Par défaut</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Navigation Anonyme</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Navigation privée</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Barre latérale</string>
   <string name="morphe_screen_filters_title">Filtres</string>

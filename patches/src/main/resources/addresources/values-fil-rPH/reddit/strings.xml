@@ -566,7 +566,6 @@ Hindi na ito maaaring i-off sa app. Mababawi lamang ito sa pamamagitan ng pag-cl
   <string name="morphe_private_browsing_mode_entry_default">Default</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonymous Browsing</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Sidebar</string>
   <string name="morphe_screen_filters_title">Mga Filter</string>

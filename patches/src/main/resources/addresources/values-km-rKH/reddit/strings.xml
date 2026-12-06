@@ -95,7 +95,6 @@ Second \"item\" text"</string>
   <!-- misc.privacy.sanitizeSharingLinksPatch -->
   <string name="morphe_share_link_domain_entry_custom">ផ្ទាល់ខ្លួន</string>
   <!-- misc.privatebrowsing.privateBrowsingModePatch -->
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_general_title">ជាទូទៅ</string>
   <string name="morphe_misc_section_privacy_title">ឯកជនភាព</string>

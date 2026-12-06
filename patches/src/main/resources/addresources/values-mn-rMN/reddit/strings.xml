@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">Үндсэн</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Нэргүй үзэх</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Нууцлаг горим</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Хажуугийн цэс</string>
   <string name="morphe_screen_filters_title">Шүүлтүүрүүд</string>

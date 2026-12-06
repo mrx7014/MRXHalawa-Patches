@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">پیش‌فرض</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">مرور ناشناس</string>
   <string name="morphe_private_browsing_mode_entry_incognito">ناشناس</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">نوار کناری</string>
   <string name="morphe_screen_filters_title">فیلترها</string>

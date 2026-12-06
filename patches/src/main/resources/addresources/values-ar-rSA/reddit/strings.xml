@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">الوضع الافتراضي</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">التصفح المجهول</string>
   <string name="morphe_private_browsing_mode_entry_incognito">وضع التخفي</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">الشريط الجانبي</string>
   <string name="morphe_screen_filters_title">تصفية</string>

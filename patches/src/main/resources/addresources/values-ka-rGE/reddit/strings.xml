@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">ნაგულისხმები</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">ანონიმური ბრაუზინგი</string>
   <string name="morphe_private_browsing_mode_entry_incognito">ინკოგნიტო</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">გვერდითი პანელი</string>
   <string name="morphe_screen_filters_title">ფილტრები</string>

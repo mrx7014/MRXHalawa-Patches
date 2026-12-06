@@ -566,7 +566,6 @@ Ovo se ne može isključiti u aplikaciji. Samo brisanje podataka aplikacije mož
   <string name="morphe_private_browsing_mode_entry_default">Podrazumevano</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonimno pretraživanje</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Inkognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Сидра бар</string>
   <string name="morphe_screen_filters_title">Filteri</string>

@@ -566,7 +566,6 @@ Această setare nu poate fi modificată în aplicație. Doar ștergerea datelor 
   <string name="morphe_private_browsing_mode_entry_default">Implicit</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Navigare anonimă</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Bara laterală</string>
   <string name="morphe_screen_filters_title">Filtre</string>

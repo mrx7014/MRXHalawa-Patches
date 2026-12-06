@@ -566,7 +566,6 @@ Dit kan nie in die toepassing afgeskakel word nie. Slegs die skoonmaak van toepa
   <string name="morphe_private_browsing_mode_entry_default">Verstek</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonieme Blaai</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Sidebalk</string>
   <string name="morphe_screen_filters_title">Filters</string>

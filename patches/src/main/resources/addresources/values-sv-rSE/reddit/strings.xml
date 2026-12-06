@@ -566,7 +566,6 @@ Detta kan inte stängas av i appen. Endast rensning av appdata ångrar detta."</
   <string name="morphe_private_browsing_mode_entry_default">Standard</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonym surfning</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Inkognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Sidofält</string>
   <string name="morphe_screen_filters_title">Filter</string>

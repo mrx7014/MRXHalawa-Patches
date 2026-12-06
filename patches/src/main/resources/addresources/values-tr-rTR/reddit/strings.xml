@@ -566,7 +566,6 @@ Bu işlem uygulama içinden kapatılamaz. Yalnızca uygulama verilerini temizlem
   <string name="morphe_private_browsing_mode_entry_default">Varsayılan</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonim Gezinme</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Gizli Sekme</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Kenar çubuğu</string>
   <string name="morphe_screen_filters_title">Filtreler</string>

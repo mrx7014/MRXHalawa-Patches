@@ -566,7 +566,6 @@ Hii haiwezi kuzimwa ndani ya programu. Kufuta data ya programu pekee ndiko kunak
   <string name="morphe_private_browsing_mode_entry_default">Chaguo-msingi</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Uvinjari usiojulikana</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Hali ya siri</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Upande wa pembeni</string>
   <string name="morphe_screen_filters_title">Vichujio</string>

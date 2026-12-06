@@ -566,7 +566,6 @@ Tätä ei voi kytkeä pois päältä sovelluksessa. Vain sovelluksen tietojen ty
   <string name="morphe_private_browsing_mode_entry_default">Oletus</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonyymi selaus</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Sivupalkki</string>
   <string name="morphe_screen_filters_title">Suodattimet</string>

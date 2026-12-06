@@ -95,7 +95,6 @@ Second \"item\" text"</string>
   <!-- misc.privacy.sanitizeSharingLinksPatch -->
   <!-- misc.privatebrowsing.privateBrowsingModePatch -->
   <string name="morphe_private_browsing_mode_entry_default">ડિફૉલ્ટ</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_feed_section_search_title">શોધો</string>
   <!-- misc.sharecontent.sharePostContentPatch -->

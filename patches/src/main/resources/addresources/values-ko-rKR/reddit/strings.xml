@@ -566,7 +566,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">기본값</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">익명 브라우징</string>
   <string name="morphe_private_browsing_mode_entry_incognito">시크릿 모드</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">사이드바</string>
   <string name="morphe_screen_filters_title">필터</string>

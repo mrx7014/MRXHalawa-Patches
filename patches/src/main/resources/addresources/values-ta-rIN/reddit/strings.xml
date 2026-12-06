@@ -514,7 +514,6 @@ Second \"item\" text"</string>
   <string name="morphe_private_browsing_mode_entry_default">இயல்புநிலை</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">பெயர் குறிப்பிடாத உலாவுதல்</string>
   <string name="morphe_private_browsing_mode_entry_incognito">இன்காக்னிட்டோ</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_filters_title">வடிகட்டிகள்</string>
   <string name="morphe_ads_screen_summary">ஃபீட் மற்றும் கருத்து விளம்பரங்கள்</string>

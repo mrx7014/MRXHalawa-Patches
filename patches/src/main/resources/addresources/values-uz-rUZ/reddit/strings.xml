@@ -566,7 +566,6 @@ Buni ilova ichida qayta yoqib bo\"lmaydi. Faqat ilova ma\"lumotlarini tozalash o
   <string name="morphe_private_browsing_mode_entry_default">Standart</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonim brauzing</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Inkognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Yon menyu</string>
   <string name="morphe_screen_filters_title">Filtrlar</string>

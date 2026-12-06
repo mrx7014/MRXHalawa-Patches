@@ -566,7 +566,6 @@ Ez az alkalmazásban nem kapcsolható ki. Csak az alkalmazás adatainak törlés
   <string name="morphe_private_browsing_mode_entry_default">Alapértelmezett</string>
   <string name="morphe_private_browsing_mode_entry_anonymous_browsing">Anonim Böngészés</string>
   <string name="morphe_private_browsing_mode_entry_incognito">Incognito</string>
-  <!-- misc.redgifs.redgifsAudioPatch -->
   <!-- misc.settings.settingsPatch -->
   <string name="morphe_screen_sidebar_title">Oldalsáv</string>
   <string name="morphe_screen_filters_title">Szűrők</string>
