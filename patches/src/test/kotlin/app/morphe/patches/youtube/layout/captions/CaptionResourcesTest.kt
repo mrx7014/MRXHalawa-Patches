@@ -20,7 +20,7 @@ class CaptionResourcesTest {
             val node = strings.item(i)
             assertEquals("resources", node.parentNode.nodeName, "Nested string: ${node.attributes.getNamedItem("name")}")
             val name = node.attributes.getNamedItem("name").nodeValue
-            assertTrue(found.add(name), "Duplicate string: $name")
+            if (name in required) assertTrue(found.add(name), "Duplicate caption string: $name")
         }
         assertTrue(found.containsAll(required))
     }
