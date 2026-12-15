@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "2.6.0",
+  "version": "2.5.0",
   "patches": [
     {
       "name": "AI channel filter",
@@ -727,7 +727,14 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "21.47.483",
+              "version": "21.49.128",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": "21.47.485",
               "versionCodes": null,
               "isExperimental": true,
               "minSdk": 29,
@@ -741,21 +748,7 @@
               "description": null
             },
             {
-              "version": "21.45.90",
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": 29,
-              "description": null
-            },
-            {
               "version": "21.35.448",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 29,
-              "description": null
-            },
-            {
-              "version": "21.30.216",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
@@ -1234,7 +1227,7 @@
       "description": "Spoofs the installer source so the app appears to be installed from an app store.",
       "default": false,
       "category": null,
-      "compatiblePackages": [],
+      "compatiblePackages": null,
       "options": [
         {
           "key": "packageInstallerName",
@@ -1618,7 +1611,7 @@
       "description": "Changes the app package name to allow installing the same app multiple times. By default \".morphe\" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.",
       "default": false,
       "category": null,
-      "compatiblePackages": [],
+      "compatiblePackages": null,
       "options": [
         {
           "key": "packageName",
@@ -3121,7 +3114,7 @@
       "description": "Disables Play Store updates by setting the version code to the maximum allowed. This patch may cause unexpected issues with some apps and does not work if the app is installed by root mounting",
       "default": false,
       "category": null,
-      "compatiblePackages": [],
+      "compatiblePackages": null,
       "options": []
     },
     {
@@ -11247,7 +11240,7 @@
       "description": "Overrides certificate pinning, allowing to inspect traffic via a proxy.",
       "default": false,
       "category": null,
-      "compatiblePackages": [],
+      "compatiblePackages": null,
       "options": []
     },
     {
@@ -12534,35 +12527,28 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "9.50.51",
+              "version": "2026.50.0",
               "versionCodes": null,
               "isExperimental": true,
-              "minSdk": 32,
+              "minSdk": 29,
               "description": null
             },
             {
-              "version": "2026.48.0",
+              "version": "2026.49.0",
               "versionCodes": null,
               "isExperimental": true,
-              "minSdk": 32,
+              "minSdk": 29,
               "description": null
             },
             {
-              "version": "2026.47.0",
+              "version": "2026.48.2",
               "versionCodes": null,
               "isExperimental": true,
-              "minSdk": 32,
+              "minSdk": 29,
               "description": null
             },
             {
               "version": "2026.40.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 32,
-              "description": null
-            },
-            {
-              "version": "2026.37.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
@@ -12580,34 +12566,6 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 28,
-              "description": null
-            },
-            {
-              "version": "9.49.54",
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": 28,
-              "description": null
-            },
-            {
-              "version": "9.44.56",
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": 26,
-              "description": null
-            },
-            {
-              "version": "9.35.54",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 26,
-              "description": null
-            },
-            {
-              "version": "9.15.51",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 26,
               "description": null
             }
           ]
@@ -14982,7 +14940,7 @@
       "description": "Spoofs the package signature of the original APK.",
       "default": false,
       "category": null,
-      "compatiblePackages": [],
+      "compatiblePackages": null,
       "options": []
     },
     {
